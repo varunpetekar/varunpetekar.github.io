@@ -36,4 +36,4 @@ To run it locally, open `index.html` in a browser.
 
 [LinkedIn](https://www.linkedin.com/in/varun-petekar/) · [Email](mailto:varunpetekar28@gmail.com) · [GitHub](https://github.com/varunpetekar)
 
-After changing `styles.css` or a script, change its `?v=` number in `index.html`, so phones do not keep using the old file.
+After changing `styles.css`, a script or the resume PDF, change its `?v=` number in `index.html`, so phones do not keep using the old file.
