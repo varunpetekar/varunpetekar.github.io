@@ -1,27 +1,36 @@
-# Varun Petekar — Portfolio
+# Varun Petekar, Data Engineer
 
-My personal portfolio site, live at **https://varunpetekar.github.io/**.
+My portfolio, built as a working dashboard. Live at **https://varunpetekar.github.io/**.
 
-I'm a Data Engineer working on BigQuery data platforms, ETL pipelines and Power BI reporting for US clients. The site covers my experience, projects, skills and certifications. My resume is available as a [PDF](https://varunpetekar.github.io/Varun_Petekar.pdf).
+I build BigQuery data platforms, ETL pipelines and Power BI reporting for US clients. My resume is also available as a [PDF](https://varunpetekar.github.io/Varun_Petekar.pdf).
 
-## Built with
+## What's on it
 
-- Plain HTML, CSS and JavaScript, with no framework and no build step
-- A custom cursor, scroll-reveal animations, animated counters and a parallax hero
-- Hosted on GitHub Pages from the `master` branch
+- **Overview:** an interactive map of the systems I've connected, key figures, what I can do for each role and measured before-and-after results
+- **Projects:** filter by tool and see how data moves through each one
+- **Career:** a timeline of work, study and certifications
+- **Skills:** tools counted by the projects that use them
+- **Cost lab:** a model of how partitioning changes a BigQuery bill
+- **SQL console:** SQLite running in the browser, with my resume as the database
 
-## Files
+Press Ctrl + K to search projects and tools. Every tab has its own link, such as `#projects/migration`, and there is a light and a dark theme.
+
+## How it works
+
+Plain HTML, CSS and JavaScript, with no framework and no build step. The charts are hand-written SVG and HTML. Hosted on GitHub Pages from `master`.
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | The whole page |
-| `styles.css` | Styles, including the mobile layout |
-| `script.js` | Cursor, reveal animations, counters, smooth scroll |
-| `Varun_Petekar.pdf` / `.docx` | Resume |
+| `data.js` | Projects, roles, skills and certifications. Edit this to update the charts and SQL tables |
+| `logos.js` | Brand logos for the system map, from Simple Icons (CC0) |
+| `index.html` | Page structure, intro text, headline figures and contact details |
+| `app.js` | Charts, tabs, cost model and SQL console |
+| `styles.css` | Both themes and the mobile layout |
+| `icon.png` | The VP logo for phone home screens (the tab icon is inside `index.html`) |
+| `vendor/sql-asm.js` | [sql.js](https://github.com/sql-js/sql.js) 1.13.0 (MIT), loaded only when the console opens |
+| `vendor/geist*.woff2` | [Geist](https://github.com/vercel/geist-font) fonts (OFL 1.1), hosted here so the page never waits for another server |
 
-## Run locally
-
-Open `index.html` in a browser.
+To run it locally, open `index.html` in a browser.
 
 ## Contact
 
